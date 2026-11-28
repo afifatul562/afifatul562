@@ -19,14 +19,3 @@ Software Quality Assurance, and System Analysis.
 - **Testing:** Manual Testing, Functional Testing, Black Box Testing
 - **Tools:** Git, GitHub, Figma, Visual Studio Code
 
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| [KampusPay](https://github.com/afifatul562/KampusPay_STTP) | Campus Financial Management System |
-| [PalikoTrip](https://github.com/afifatul562/PalikoTrip) | Tourism Mobile Application |
-| [TiNgaji](https://github.com/afifatul562/TiNgaji) | Geographic Information System |
-
-## Connect with Me
-
-[LinkedIn](https://www.linkedin.com/in/afifatul-mawaddah)
